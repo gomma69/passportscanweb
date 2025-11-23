@@ -1,0 +1,38 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 22 Nov 2025 21:29:45 at https://www.passportscan.net/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.passportscan.net/ -O1 "D:\WEB\webpassportscan" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:30:13	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://www.passportscan.net/)
+21:30:13	Error: 	"Method Not Allowed" (405) at link https://www.passportscan.net/xmlrpc.php (from https://www.passportscan.net/)
+21:34:20	Warning: 	Retry after error -4 (Connect Error) at link https://3.79.61.226/wp-content/uploads/2024/04/googleplay-300x88.png (from https://www.passportscan.net/scanning-ids/)
+21:34:20	Warning: 	Retry after error -4 (Connect Error) at link https://3.79.61.226/wp-content/uploads/2024/04/appstore-300x89.png (from https://www.passportscan.net/scanning-ids/)
+21:36:08	Error: 	"Not Found" (404) at link https://www.passportscan.net/blog/feed/ (from https://www.passportscan.net/blog/)
+21:38:03	Warning: 	Moved Permanently for https://www.passportscan.net/fr/clientes/
+21:38:03	Warning: 	File has moved from https://www.passportscan.net/fr/clientes/ to https://www.passportscan.net/fr/clients/
+21:39:40	Error: 	"Not Found" (404) at link https://www.passportscan.net/GET (from https://www.passportscan.net/wp-content/cache/minify/4407c.js)
+21:39:40	Error: 	"Not Found" (404) at link https://www.passportscan.net/placeholder.jpg (from https://www.passportscan.net/wp-content/cache/minify/4407c.js)
+21:39:40	Error: 	"Not Found" (404) at link https://www.passportscan.net/window.location.href (from https://www.passportscan.net/wp-content/cache/minify/4407c.js)
+21:39:41	Error: 	"Not Found" (404) at link https://www.passportscan.net/POST (from https://www.passportscan.net/wp-content/cache/minify/4407c.js)
+21:39:41	Warning: 	Retry after error -4 (Connect Error) at link https://3.79.61.226/wp-content/uploads/2024/04/googleplay-300x88.png (from https://www.passportscan.net/scanning-ids/)
+21:39:41	Warning: 	Retry after error -4 (Connect Error) at link https://3.79.61.226/wp-content/uploads/2024/04/appstore-300x89.png (from https://www.passportscan.net/scanning-ids/)
+21:39:41	Warning: 	Moved Permanently for https://www.passportscan.net/Contactez-nous/
+21:39:41	Warning: 	File has moved from https://www.passportscan.net/Contactez-nous/ to https://www.passportscan.net/contact-us/
+21:39:41	Error: 	"Not Found" (404) at link https://www.passportscan.net/it/blog/feed/ (from https://www.passportscan.net/it/blog/)
+21:40:31	Error: 	"Not Found" (404) at link https://www.passportscan.net/es/blog/feed/ (from https://www.passportscan.net/es/blog/)
+21:41:00	Error: 	"Not Found" (404) at link https://www.passportscan.net/fr/blog/feed/ (from https://www.passportscan.net/fr/blog/)
+21:41:27	Error: 	"Not Found" (404) at link https://www.passportscan.net/de/blog/feed/ (from https://www.passportscan.net/de/blog/)
+21:41:53	Error: 	"Not Found" (404) at link https://www.passportscan.net/pt-pt/blog/feed/ (from https://www.passportscan.net/pt-pt/blog/)
+21:42:20	Error: 	"Not Found" (404) at link https://www.passportscan.net/th/blog/feed/ (from https://www.passportscan.net/th/blog/)
+21:42:48	Error: 	"Not Found" (404) at link https://www.passportscan.net/it/GET (from https://www.passportscan.net/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1762269973)
+21:42:48	Error: 	"Not Found" (404) at link https://www.passportscan.net/it/placeholder.jpg (from https://www.passportscan.net/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1762269973)
+21:42:48	Error: 	"Not Found" (404) at link https://www.passportscan.net/it/window.location.href (from https://www.passportscan.net/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1762269973)
+21:42:48	Error: 	"Not Found" (404) at link https://www.passportscan.net/it/POST (from https://www.passportscan.net/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1762269973)
+21:42:48	Error: 	"Connect Error" (-4) after 2 retries at link https://3.79.61.226/wp-content/uploads/2024/04/googleplay-300x88.png (from https://www.passportscan.net/scanning-ids/)
+21:42:48	Error: 	"Connect Error" (-4) after 2 retries at link https://3.79.61.226/wp-content/uploads/2024/04/appstore-300x89.png (from https://www.passportscan.net/scanning-ids/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 13 minutes 3 seconds : 1379 links scanned, 1353 files written (52476110 bytes overall) [30784323 bytes received at 39315 bytes/sec], 33075761 bytes transferred using HTTP compression in 1093 files, ratio 30%, 13.8 requests per connection
+(19 errors, 8 warnings, 0 messages)

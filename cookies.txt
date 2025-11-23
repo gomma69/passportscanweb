@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+kdlis-zgph.maillist-manage.net	TRUE	/	FALSE	1999999999	zalb_c72887300d	360a4ff6202c12d38dc85e4ef6cecc6d
+kdlis-zgph.maillist-manage.net	TRUE	/	FALSE	1999999999	ZCAMPAIGN_CSRF_TOKEN	f38244d1-5542-4204-8675-2e38682d0d36
+kdlis-zgph.maillist-manage.net	TRUE	/	FALSE	1999999999	SameSite	Strict
+kdlis-zgph.maillist-manage.net	TRUE	/	FALSE	1999999999	priority	high
+
